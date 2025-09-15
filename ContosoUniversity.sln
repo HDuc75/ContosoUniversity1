@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36025.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContosoUniversity", "ContosoUniversity\ContosoUniversity.csproj", "{ACAAC86B-8D1C-4D5D-855C-35705A3431BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "WebApplication1\WebApplication1.csproj", "{206685F9-829E-4EC6-9DFC-3E8C0625976E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACAAC86B-8D1C-4D5D-855C-35705A3431BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACAAC86B-8D1C-4D5D-855C-35705A3431BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACAAC86B-8D1C-4D5D-855C-35705A3431BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACAAC86B-8D1C-4D5D-855C-35705A3431BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{206685F9-829E-4EC6-9DFC-3E8C0625976E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{206685F9-829E-4EC6-9DFC-3E8C0625976E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{206685F9-829E-4EC6-9DFC-3E8C0625976E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{206685F9-829E-4EC6-9DFC-3E8C0625976E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B4DFF83-7091-446E-B2B1-9EDB1B5F4183}
+	EndGlobalSection
+EndGlobal
